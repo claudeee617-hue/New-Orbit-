@@ -18,6 +18,18 @@ ORBIT's engineering rule is **evidence before confidence**: changes should be te
 
 5. In your first pull request, explain the problem, the smallest useful change, the tests you ran, and anything you could not verify.
 
+## Starter issues
+
+The following scoped tasks are open for community contributors:
+
+- [Windows PowerShell quick-start walkthrough](https://github.com/claudeee617-hue/New-Orbit-/issues/64) — documentation-only first contribution
+- [Reproducible WITNESS coverage example](https://github.com/claudeee617-hue/New-Orbit-/issues/65) — CLI documentation and synthetic fixtures
+- [GitHub Action fork-PR integration tests](https://github.com/claudeee617-hue/New-Orbit-/issues/66) — deterministic security-focused tests
+- [Database migration upgrade tests](https://github.com/claudeee617-hue/New-Orbit-/issues/67) — temporary databases and synthetic records
+- [Clean-machine quick-start verification checklist](https://github.com/claudeee617-hue/New-Orbit-/issues/68) — reproducible setup documentation
+
+Please check that an issue is still unassigned/unclaimed and comment before beginning. These are real project tasks, not guaranteed beginner tasks; ask for scope clarification if needed.
+
 ## Good ways to contribute
 
 These are contribution areas, not claims that a particular issue is already open. Please open or comment on an issue to agree on scope before implementing a larger change.
