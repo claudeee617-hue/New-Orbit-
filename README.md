@@ -200,6 +200,8 @@ See [the threat model](docs/THREAT_MODEL.md), [technical design](docs/architectu
 
 ## Contributing
 
+New contributors: start with the [Community Contributor Guide](docs/COMMUNITY_CONTRIBUTOR_GUIDE.md) for a focused setup path, contribution areas, and PR checklist.
+
 The architecture and current roadmap are documented in [docs/ROADMAP.md](docs/ROADMAP.md). Contributions should include tests, source evidence for claims, and updated build-state notes. Do not submit real secrets, private repository data or hardware logs containing credentials.
 
 ## Security and contribution
